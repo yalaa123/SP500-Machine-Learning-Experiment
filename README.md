@@ -22,12 +22,20 @@ An R² below 0 means the model did worse than always guessing the average.
 
 ## Run it
 
+The price data isn't included here. To get it:
+
+1. Open [S&P 500 on FRED](https://fred.stlouisfed.org/series/SP500).
+2. Set the dates to 3 November 2021 to 3 November 2026, the range I used.
+3. Click **Download**, choose **CSV**, and save it as `SP500.csv` next to `ML.py`.
+
+Other dates will give slightly different scores.
+
+Then run:
+
 ```
 pip install pandas numpy scikit-learn
 python ML.py
 ```
-
-`SP500.csv` holds daily closing prices from FRED.
 
 ## What I learned
 
