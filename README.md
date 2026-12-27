@@ -37,6 +37,6 @@ pip install pandas numpy scikit-learn
 python ML.py
 ```
 
-## What I learned
+## Conclusion
 
-Past daily returns say almost nothing about tomorrow's. I also learned to always compare a model with a simple guess, because 47.8% means little until you know that "always up" gets 52.2%.
+The experiment did not produce a useful predictive model, but provided experience with data analysis, feature engineering, Linear Regression, and model evaluation.
